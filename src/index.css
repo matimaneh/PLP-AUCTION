@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #010C1E;
+    color: #F8FAFC;
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    overflow-x: hidden;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+.font-display {
+  font-family: 'Barlow Condensed', sans-serif;
+}
+
+.gold-card-frame {
+  background: linear-gradient(145deg, #F5C451 0%, #B88332 45%, #E5B05C 100%);
+  padding: 3px;
+  box-shadow: 0 12px 32px rgba(229, 176, 92, 0.18), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+}
+
+.tactile-btn {
+  transition: transform 120ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 120ms ease, filter 120ms ease;
+}
+.tactile-btn:active:not(:disabled) {
+  transform: translateY(2px) scale(0.985);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

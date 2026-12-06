@@ -1,0 +1,24 @@
+{
+  "name": "Pak Login Pak - Season 4 Player Auction",
+  "short_name": "PLP S4 Auction",
+  "description": "Official Player Draft & Live Auction App - Komunitas Mobile Legends Pak Login Pak",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#010C1E",
+  "theme_color": "#010C1E",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
